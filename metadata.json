@@ -1,0 +1,6 @@
+{
+  "name": "Milk Team",
+  "description": "Fresh Milk. Trusted Quality. Delivered Daily. Dairy inventory, quality assurance, customer ordering, and morning route delivery platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
